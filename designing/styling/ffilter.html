@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glassmorphism Preview</title>
+    <style>
+        /* Modern background to show off the blur effect */
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(45deg, #001D3D, #0072BC, #00C6FF); /* EN3 Branding Colors */
+            font-family: 'Inter', sans-serif;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.1); /* Semi-transparent */
+            backdrop-filter: blur(10px); /* Frosted effect */
+            border: 1px solid rgba(255, 255, 255, 0.2); /* Glass edge */
+            border-radius: 16px; /* Smooth corners */
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1); /* Depth */
+            
+            /* Sizing and Spacing */
+            padding: 40px;
+            width: 350px;
+            text-align: center;
+            color: white;
+        }
+
+        .glass-card h2 {
+            margin: 0 0 16px; /* 8pt grid multiple */
+            font-size: 25px; /* Modular scale level */
+        }
+
+        .glass-card p {
+            font-size: 16px; /* Base font size */
+            opacity: 0.9;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="glass-card">
+        <h2>Vednexo Booking</h2>
+        <p>Experience the divine through modern technology. Book your next pooja with frosted-glass elegance.</p>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!-- The clamp() Function
+The clamp() function is the most powerful tool for this. It takes three values:
+1. Minimum
+2. Preferred
+3. Maximum 
+Example: font-size: clamp(1rem, 5vw, 3rem);
+Using calc() for Precision
+Sometimes 5vw is too "wild"—it might grow too fast. You can use calc() inside your preferred value to add a "baseline" to your scaling.
+
+The Formula:
+font-size: clamp(1rem, calc(1rem + 2vw), 2.5rem);
+-->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vednexo | Fluid Design System</title>
+    <style>
+        :root {
+            /* Branding Colors */
+            --en3-blue: #0072BC;
+            --dark-navy: #001D3D;
+            
+            /* 8pt Grid System (Multiples of 8) */
+            --space-xs: 8px;
+            --space-m: 24px;
+            --space-xl: 64px;
+
+            /* Fluid Typography (clamp magic) */
+            /* Min: 2.5rem, Ideal: 8vw, Max: 5rem */
+            --fluid-h1: clamp(2.5rem, 8vw, 5rem);
+            /* Min: 1rem, Ideal: 1vw+0.5rem, Max: 1.25rem */
+            --fluid-body: clamp(1rem, 1vw + 0.5rem, 1.25rem);
+
+            /* Glassmorphism Variables */
+            --glass-bg: rgba(255, 255, 255, 0.1);
+            --glass-border: rgba(255, 255, 255, 0.2);
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Inter', sans-serif;
+            background: var(--dark-navy);
+            color: white;
+            line-height: 1.5;
+            overflow-x: hidden;
+        }
+
+        /* Hero Container using Negative Space */
+        .hero {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: var(--space-xl);
+            background: radial-gradient(circle at top right, #00C6FF, var(--dark-navy));
+        }
+
+        /* Glassmorphism Card */
+        .glass-card {
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: var(--space-m);
+            padding: var(--space-xl);
+            max-width: 800px;
+            text-align: center;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.3);
+        }
+
+        /* Fluid Headline */
+        h1 {
+            font-size: var(--fluid-h1);
+            margin-bottom: var(--space-m);
+            line-height: 1.1;
+            font-weight: 800;
+        }
+
+        /* Fluid Body Text */
+        p {
+            font-size: var(--fluid-body);
+            margin-bottom: var(--space-xl);
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Neomorphic-style Button Highlight */
+        .btn-primary {
+            background: var(--en3-blue);
+            color: white;
+            text-decoration: none;
+            padding: 16px 40px; /* 8pt multiples */
+            border-radius: 50px;
+            font-weight: bold;
+            display: inline-block;
+            transition: transform 0.3s ease;
+            box-shadow: 0 10px 20px rgba(0, 114, 188, 0.4);
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+        <div class="glass-card">
+            <h1>Vednexo Pooja <br> Booking</h1>
+            <p>
+                Experience spiritual growth with a modern touch. Use our modular 
+                platform to book verified Pandits for any occasion, anytime.
+            </p>
+            <a href="#" class="btn-primary">Book Now</a>
+        </div>
+    </section>
+
+</body>
+</html>

@@ -1,0 +1,34 @@
+//--------------------------------
+// 4 Pillers of UI / UX
+//--------------------------------
+1. Typography Scale: - 
+   ------------------
+        |- Formula: Size_n = Base \times (Ratio)^n
+        Step           Calculation      Result (Rounded)        Typical Use
+        Base            16 * 1.250^0       16px                     Body 
+        Level 1         16 * 1.250^1       20px                     H4 or Subheads
+        Level 2         16 * 1.250^2       25px                     H3
+        Level 3         16 * 1.250^3       31.25px                  H2
+        Level 4         16 * 1.250^4       39px                     H1
+
+        |- Common used ratios
+                    |-------------- 1.067 (Minor Second): Very subtle. Good for dense, data-heavy dashboards.
+                    |-------------- 1.200 (Minor Third): Clean and modern. Great for general business sites.
+                    |-------------- 1.414 (Augmented Fourth): High contrast. Best for portfolios or bold marketing sites.
+                    |-------------- 1.618 (The Golden Ratio): Classic, highly dramatic hierarchy.
+
+2. The 8pt Grid System: - Everything (padding, margin, icon sizes) should be a multiple of 8. This ensures a 
+   ---------------------  clean, professional look across all screen sizes.
+
+3. Color Theory (60-30-10 Rule): -  Use $60\%$ primary color (usually a neutral), $30\%$ secondary, and $10\%$
+   -----------------------------    accent. For uniqueness, explore Analogous or Triadic color schemes instead of just "Blue/White."
+
+4. Negative Space: - Advanced designers don't ask "What else can I add?" they ask "What else can I remove?"
+   ---------------   White space is a tool, not an empty gap.
+
+//------------------------
+// Advanced CSS
+//----------------------
+1. Glassmorphism & Neomorphism: -
+   ----------------------------
+   

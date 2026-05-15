@@ -1,0 +1,8 @@
+Note runnig like 'npx ts-node basics.ts' This gives 
+and follow these steps
+    Need to install the following packages:
+    ts-node@10.9.2
+    Ok to proceed? (y) y
+    npm notice
+
+    and then run 'npx tsc --init' to init the ts config file
